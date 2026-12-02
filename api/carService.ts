@@ -23,3 +23,15 @@ export const getAllCarMake = async () => {
    const d = await res.data
    return d
 }
+
+export const getAllCarModels = async () => {
+   const res = await api.get('/cars/model')
+   const d = await res.data
+   return d
+}
+
+export const createCarModel = async(data:any)=>{
+   const res = await api.post('/cars/create/model',data)
+   const d = await res.data
+   return d
+}

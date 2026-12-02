@@ -132,4 +132,12 @@
   html {
     @apply font-sans;
   }
+
+  button{
+    @apply cursor-pointer
+  }
+
+  .form-control{
+    @apply w-full rounded-lg px-5 py-2.5 text-sm bg-transparent border
+  }
 }

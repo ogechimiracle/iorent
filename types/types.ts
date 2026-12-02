@@ -11,3 +11,10 @@ export interface CarMakeProps{
    name:string,
    slug:string
 }
+
+export interface CarModelProps {
+   id: string,
+   name: string,
+   slug: string,
+   makeId: string
+}

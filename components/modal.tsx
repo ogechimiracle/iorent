@@ -8,12 +8,14 @@ interface ModalProps {
   onClose: () => void;
   title: string;
   children: React.ReactNode;
+  size?: string
 }
 
 export default function Modal({
   isOpen,
   onClose,
   title,
+  size,
   children,
 }: ModalProps) {
   // Handle ESC key press to close modal
@@ -51,7 +53,7 @@ export default function Modal({
         role="dialog"
         aria-modal="true"
         aria-labelledby="modal-title"
-        className="relative z-10 w-full max-w-lg rounded-xl bg-white p-6 shadow-2xl dark:bg-zinc-900 dark:border dark:border-zinc-800 transition-all transform scale-100 animate-scale-up"
+        className={`relative z-10 w-full  ${size ? size : "lg:max-w-xl"}  rounded-xl bg-white p-6 shadow-2xl dark:bg-zinc-900 dark:border dark:border-zinc-800 transition-all transform scale-100 animate-scale-up`}
       >
         {/* Header */}
         <div className="flex items-center justify-between pb-4 border-b border-zinc-200 dark:border-zinc-800">
